@@ -1,0 +1,1 @@
+SKU | Nome | Descrição | Preço | Código de Barras | Etiqueta
